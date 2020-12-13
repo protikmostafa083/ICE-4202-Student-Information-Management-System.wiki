@@ -226,3 +226,136 @@ your bill has been paid successfully. Thanks!” - pop up will show.
 -"Service unavailable, please try again".
 
 ### 3.1.2 Teacher Perspective
+
+1. **As a** teacher\
+**I want to** check all the courses that I am taking in the ongoing semester\
+**So that,** I can keep track of my courses.
+
+* **Confirmation/Acceptance**: \
+–Open the homepage\
+–Click on "Courses" tab\
+–Choose the batch.\
+–Teachers can then view the courses that they are taking in the ongoing semester.
+
+
+2. **As a** teacher\
+**I want to** edit the exam marks\
+**So that,** I can upload marks of recently given examination.
+
+* **Confirmation/Acceptance**:\
+–Open the homepage\
+–Click on "Courses" tab\
+–Choose the batch.\
+–Teachers can then view the courses that they are taking in the ongoing semester.\
+–Choose the course\
+–Choose the preset exam name\
+–Put marks beside the roll number of every students\
+–Click on save.
+
+**(a) Success:** \
+-Exam marks have been updated. Thanks!” - pop up will show.
+
+**(b) Failure:** \
+-"Service unavailable, please try again".
+
+
+3. **As a** teacher\
+**I want to** retrieve information of a student\
+**So that,** I can contact easily.
+
+* **Confirmation/Acceptance**:\
+–Open the homepage\
+–Click on "Courses" tab\
+–Choose the "students" option.\
+–Choose the batch and section.\
+–Teachers can then view the about part of students.
+
+
+4. **As a** teacher\
+**I want to** upload course materials\
+**So that,** I can keep the students up to date with the curriculum.
+
+
+* **Confirmation/Acceptance**:\
+–Open the homepage\
+–Click on "Courses" tab\
+–Choose the batch.\
+–Teachers can then view the courses that they are taking in the ongoing semester.\
+–Choose the course\
+–Choose the date\
+–Select the lecture material to be uploaded\
+–Click on upload.
+
+**(a) Success:** \
+-Attachment has been uploaded. Thanks!” - pop up will show.
+
+**(b) Failure:** \
+-"Service unavailable, please try again".
+
+5. **As a** teacher\
+**I want to** update the attendance for a day\
+**So that,** I can keep track of the students being present in the class.
+
+* **Confirmation/Acceptance**:\
+–Open the homepage\\
+–Click on "Courses" tab
+–Choose a particular course.\
+–Choose the batch and section.\
+–Mark the students those are present in the class.\
+–Click on save.
+
+### 3.1.3 Admin/Authority Perspective
+
+1. **As an** admin\
+**I want to** retrieve information of a student\
+**So that,** I can contact easily.
+
+* **Confirmation/Acceptance**:\
+–Open the homepage\
+–Click on "Courses" tab\
+–Choose the "students" option.\
+–Choose the batch and section.\
+–Admin can then view the about part of students.
+
+
+2. **As an** admin\
+**I want to** update the notice board\
+**So that,** I can circulate information to the students.
+
+* **Confirmation/Acceptance**:\
+–Open the homepage\
+–Click on "Notices" tab\
+–Click on "new notice" option.\
+–Edit the notice field\
+–Click on save.
+
+3. **As an** admin\
+**I want to** check the result of students\
+**So that,** I can take decisions carefully for the students.
+
+* **Confirmation/Acceptance**:\
+–Open the homepage\
+–Click on "Results" tab\
+–Choose a batch and subject.\
+–Click "submit".\
+–Admin will then be able to view the result of a particular batch in that chosen subject.
+
+### 3.2 Non Functional Requirements
+**Performance Requirement:**\
+The requirements in this section provide a detailed specification of the user interaction with the software
+and measurements placed on the system performance.
+* The system must not accumulate high numbers of users without any fault.
+* Response to any kind of interaction must take no longer than 3 seconds to appear on the screen.
+* All of the provided information by the system must be accurate, reliable and trustworthy to the users.
+* If the system loses the connection to the Internet, the user should be informed. 
+
+**Safety Requirements:**
+* To ensure no data is lost in case the user decides to change devices or if the user’s device is extensively damaged all data will be stored in cloud storage.
+
+**Security Requirements:**
+* The Application shall not grant access to an unauthorized user and the Application shall not communicate with any other devices or servers while in use by the user.
+* System will use secure database.
+
+**Error Handling:**
+* OS must handle expected or non-expected errors in ways that prevent loss in information and long down
+time period.
