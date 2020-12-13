@@ -359,3 +359,18 @@ and measurements placed on the system performance.
 **Error Handling:**
 * OS must handle expected or non-expected errors in ways that prevent loss in information and long down
 time period.
+
+# Appendices
+# Appendix A
+# Glossary
+
+**SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The
+software requirements specification lays out functional and non-functional requirements, and it may include a
+set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
+
+
+**Framework:** A framework is a platform for developing software applications. It provides a foundation on
+which software developers can build programs for a specific platform.
+
+
+**Proprietary:** Owned by that particular company/person etc.
