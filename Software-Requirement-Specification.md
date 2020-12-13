@@ -5,12 +5,7 @@
 
 ### 1.1  Purpose
 
-This SRS Document contains the complete software requirements for the Online Student Information Management
-System. It describes the system design and architectural design along with the details that are needed to
-implement the system. It provides the visibility in the design and provides information and guidance needed
-for software support. It is a new, reliable and fast student management software that will help you with your
-daily student management routines along with calculating final grades, managing assignments, attendance and
-paperwork.
+This SRS Document contains the complete software requirements for the Online Student Information Management System. It describes the system design and architectural design along with the details that are needed to implement the system. It provides the visibility in the design and provides information and guidance needed for software support. It is a new, reliable and fast student management software that will help you with your daily student management routines along with calculating final grades, managing assignments, attendance and paperwork.
 
 ### 1.2 Intended Audience
 
