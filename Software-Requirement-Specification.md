@@ -115,19 +115,17 @@ Operating environment for the Student Information Management System is as listed
 
 1. **As a** user\
 **I want to** change my password\
-**So that,** I can keep my account secure.
-*  **Confirmation/Acceptance:**\
+**So that,** I can keep my account secure.\
+**Confirmation/Acceptance:**\
 -Open the profile tab\
 -Click on Setting\
 -Click on ChangePassword\
 -Enter the new password\
 -Enter the old password\
--Click on Save
-
+-Click on Save\
 **(a) Success:** \
 -Congratulations!\
-your password has been changed. Thanks!” - pop up will show.
-
+your password has been changed. Thanks!” - pop up will show.\
 **(b) Failure:** \
 -Old password may not match with the given password [now], show error: Please provide your old
 password correctly.\
@@ -136,13 +134,13 @@ password correctly.\
 
 2. **As a** user\
 **I want to** login into my account.\
-**So that,** I utilize the features of the web application.
-* **Confirmation/Acceptance:** \
+**So that,** I utilize the features of the web application.\
+**Confirmation/Acceptance:** \
 –Open the URL\
 –Enter the new password\
 –Enter the old password\
-–Click on Login
- **(a) Success:** \
+–Click on Login\
+**(a) Success:** \
 -Valid user Logged in and referred to the home page!\
 -’Remember me’ ticked - store cookie/automatic login next time.\
 -’Remember me’ not ticked - force login next time.\
@@ -156,9 +154,8 @@ password correctly.\
 
 1. **As a** student\
 **I want to** check my numbers for the ongoing semester\
-**So that,** I can keep track of my performance.
-
-* **Confirmation/Acceptance**: \
+**So that,** I can keep track of my performance.\
+**Confirmation/Acceptance**: \
 –Open the homepage\
 –Click on "Current Exam Marks" tab\
 –Choose a particular course\
@@ -166,17 +163,16 @@ password correctly.\
 
 2. **As a** student\
 **I want to** check all previous courses offered by university\
-**So that,** I can keep track of my CGPA.
-* **Confirmation/Acceptance**: \
+**So that,** I can keep track of my CGPA.\
+**Confirmation/Acceptance**: \
 –Open the homepage\
 –Click on "Course History" tab\
 –Students can then view the read only version of the names and corresponding result of all the previous courses along with CGPA on top of the page.
 
 3. **As a** student\
 **I want to** check my personal information\
-**So that,** I can keep my profile up to date.
-
-* **Confirmation/Acceptance**: \
+**So that,** I can keep my profile up to date.\
+**Confirmation/Acceptance**: \
 –Open the homepage\
 –Click on "Profile" tab\
 –Students can then view the previously saved version of their profile.\
@@ -184,9 +180,8 @@ password correctly.\
 
 4. **As a** student\
 **I want to** check my attendance summary\
-**So that,** I can keep track of the attendance percentage.
-
-* **Confirmation/Acceptance**: \
+**So that,** I can keep track of the attendance percentage.\
+**Confirmation/Acceptance**: \
 –Open the homepage \
 –Click on "Attendance Summary" tab \
 –Choose a particular course \
@@ -194,18 +189,16 @@ password correctly.\
 
 5. **As a** student \
 **I want to** check the notice board \
-**So that,** I can be aware of upcoming programs.
-
-* **Confirmation/Acceptance:** \
+**So that,** I can be aware of upcoming programs.\
+**Confirmation/Acceptance:** \
 –Open the homepage\
 –Click on "Notices" tab\
 –Students can then view the notices offered by authority.
 
 6. **As a** student\
 **I want to** pay my bills online \
-**So that,** I can be able to pay my due in time.
-
-* **Confirmation/Acceptance:** \
+**So that,** I can be able to pay my due in time.\
+**Confirmation/Acceptance:** \
 –Open the profile tab \
 –Click on "Bill and Payment" tab \
 –Click on Bill Details \
@@ -213,12 +206,10 @@ password correctly.\
 –Click on "Pay online" option. \
 –Choose the payment method - Visa/Master Card/PayPal/Tcash.\
 –Fill up the required account details.\
-–Click on "Pay".
-
+–Click on "Pay".\
 **(a) Success**: \
 -Congratulations! \
-your bill has been paid successfully. Thanks!” - pop up will show.
-
+your bill has been paid successfully. Thanks!” - pop up will show.\
 **(b) Failure:**
 -"Insufficient balance, please try again later". \
 -"Card has been expired, try again with different account". \
@@ -229,9 +220,8 @@ your bill has been paid successfully. Thanks!” - pop up will show.
 
 1. **As a** teacher\
 **I want to** check all the courses that I am taking in the ongoing semester\
-**So that,** I can keep track of my courses.
-
-* **Confirmation/Acceptance**: \
+**So that,** I can keep track of my courses.\
+**Confirmation/Acceptance**: \
 –Open the homepage\
 –Click on "Courses" tab\
 –Choose the batch.\
@@ -240,9 +230,8 @@ your bill has been paid successfully. Thanks!” - pop up will show.
 
 2. **As a** teacher\
 **I want to** edit the exam marks\
-**So that,** I can upload marks of recently given examination.
-
-* **Confirmation/Acceptance**:\
+**So that,** I can upload marks of recently given examination.\
+**Confirmation/Acceptance**:\
 –Open the homepage\
 –Click on "Courses" tab\
 –Choose the batch.\
@@ -250,20 +239,17 @@ your bill has been paid successfully. Thanks!” - pop up will show.
 –Choose the course\
 –Choose the preset exam name\
 –Put marks beside the roll number of every students\
-–Click on save.
-
+–Click on save.\
 **(a) Success:** \
--Exam marks have been updated. Thanks!” - pop up will show.
-
+-Exam marks have been updated. Thanks!” - pop up will show.\
 **(b) Failure:** \
 -"Service unavailable, please try again".
 
 
 3. **As a** teacher\
 **I want to** retrieve information of a student\
-**So that,** I can contact easily.
-
-* **Confirmation/Acceptance**:\
+**So that,** I can contact easily.\
+**Confirmation/Acceptance**:\
 –Open the homepage\
 –Click on "Courses" tab\
 –Choose the "students" option.\
@@ -273,10 +259,8 @@ your bill has been paid successfully. Thanks!” - pop up will show.
 
 4. **As a** teacher\
 **I want to** upload course materials\
-**So that,** I can keep the students up to date with the curriculum.
-
-
-* **Confirmation/Acceptance**:\
+**So that,** I can keep the students up to date with the curriculum.\
+**Confirmation/Acceptance**:\
 –Open the homepage\
 –Click on "Courses" tab\
 –Choose the batch.\
@@ -284,19 +268,16 @@ your bill has been paid successfully. Thanks!” - pop up will show.
 –Choose the course\
 –Choose the date\
 –Select the lecture material to be uploaded\
-–Click on upload.
-
+–Click on upload.\
 **(a) Success:** \
--Attachment has been uploaded. Thanks!” - pop up will show.
-
+-Attachment has been uploaded. Thanks!” - pop up will show.\
 **(b) Failure:** \
 -"Service unavailable, please try again".
 
 5. **As a** teacher\
 **I want to** update the attendance for a day\
-**So that,** I can keep track of the students being present in the class.
-
-* **Confirmation/Acceptance**:\
+**So that,** I can keep track of the students being present in the class.\
+**Confirmation/Acceptance**:\
 –Open the homepage\\
 –Click on "Courses" tab
 –Choose a particular course.\
@@ -308,9 +289,8 @@ your bill has been paid successfully. Thanks!” - pop up will show.
 
 1. **As an** admin\
 **I want to** retrieve information of a student\
-**So that,** I can contact easily.
-
-* **Confirmation/Acceptance**:\
+**So that,** I can contact easily.\
+**Confirmation/Acceptance**:\
 –Open the homepage\
 –Click on "Courses" tab\
 –Choose the "students" option.\
@@ -320,9 +300,8 @@ your bill has been paid successfully. Thanks!” - pop up will show.
 
 2. **As an** admin\
 **I want to** update the notice board\
-**So that,** I can circulate information to the students.
-
-* **Confirmation/Acceptance**:\
+**So that,** I can circulate information to the students.\
+**Confirmation/Acceptance**:\
 –Open the homepage\
 –Click on "Notices" tab\
 –Click on "new notice" option.\
@@ -331,9 +310,8 @@ your bill has been paid successfully. Thanks!” - pop up will show.
 
 3. **As an** admin\
 **I want to** check the result of students\
-**So that,** I can take decisions carefully for the students.
-
-* **Confirmation/Acceptance**:\
+**So that,** I can take decisions carefully for the students.\
+**Confirmation/Acceptance**:\
 –Open the homepage\
 –Click on "Results" tab\
 –Choose a batch and subject.\
