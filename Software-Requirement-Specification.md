@@ -42,3 +42,187 @@ Marketing department can use this SRS to get an idea about what they are going t
 are the features of this project and how this features will help the clients or users.
 
 ### 1.4 Product Scope
+This web application is built for teachers and students. It will be built from scratch and contain features that
+will ease up the day to day academic tasks and management for the users.
+The basic scopes of this web application are as follows:
+1. To cater to all types of courses offered by the administration of the university to the students.
+2. To facilitate students and instructors with suitable interface for detailed view of courses and other details
+regarding course.
+3. To facilitate editing option to users. Users can retrieve student information from database.
+4. To enable an option to store information about students.
+5. To enable teachers to upload lectures and course materials in the server.
+6. To facilitate tracking attendance and keeping it in a database.
+7. To cater automated result calculation system based on the marks for every course.
+8. To facilitate an online bill payment system for students.
+9. To facilitate notice board for students in terms of departments and sections.
+
+### 1.5 Risk Definition
+
+1. For unstable network connection, inputting marks, tracking attendance, file uploading can be disrupted.
+2. Too many server request is not controllable for the server.
+3. Too much user at a same time can cause server traffic.
+
+## Chapter 2
+
+# Overall Description
+
+We are going to build a web based application that will provide help to the users who are basically teachers
+or students of same institution. It will be a common platform for the teacher and students to provide support
+and take help.
+
+### 2.1 User Classes and Characteristics
+
+* User can be a university student.
+* User can be a university professor.
+* User can be a member of admin panel of the university.
+
+### 2.2 User Needs
+University teachers, students and authority will be using this application. If the teachers need to assign some
+works to the students, track attendance, bring up the previous record of the students, save or pull information
+of students, upload lecture materials and lecture they will find this web application useful. If they also need
+the contact information, they can access it from the database. The students will find it useful as the entire
+course timeline is organised and they can easily access them in a single place. They can also keep track of
+their marks of previous examinations, courses. The admin panel or the university authority can check up on
+the summary of data here at a glance. They can circulate necessary information in the notice board if needed.
+Because of this being a web application, everyone can access it from any device, anytime at their sweet will.
+This platform will be a domain where the teachers, students and admin can have help to run the organization
+in an organised manner.
+
+### 2.3 Operating Environment
+Operating environment for the Student Information Management System is as listed below:
+* Operating system: Any kind of OS which supports web browsing.
+* Database: PostgreSQL.
+* Platform: Python, Django Framework.
+
+### 2.4 Constraints
+* We have to develop the application in Python language using Django framework.
+* The developed system must work in the client’s operating environment, which is Windows and mobile phone.
+* The type of web pages should be responsive.
+* This problem must be solved in 3 months with the given amount.
+* User’s current training/education level must be given.
+
+### 2.5 Assumptions
+* Users can read and write English.
+* Users have internet connection.
+* The users have latest smart phone/tab/computer.
+* Users are familiar with web browsing and can interact with website.
+* Proper browser should be used for the web app.
+* Users have some basic ideas of operating this kind of app.
+
+## Chapter 3
+# Requirements
+### 3.1 Functional Requirements
+
+1. **As a** user\
+**I want to** change my password\
+**So that,** I can keep my account secure.
+*  **Confirmation/Acceptance:**\
+-Open the profile tab\
+-Click on Setting\
+-Click on ChangePassword\
+-Enter the new password\
+-Enter the old password\
+-Click on Save
+
+**(a) Success:** \
+-Congratulations!\
+your password has been changed. Thanks!” - pop up will show.
+
+**(b) Failure:** \
+-Old password may not match with the given password [now], show error: Please provide your old
+password correctly.\
+-New password is less than 6 digits, show error: Password must include at least 6 digits time.\
+-Any field left blank, show error: All the fields must be filled up.
+
+2. **As a** user\
+**I want to** login into my account.\
+**So that,** I utilize the features of the web application.
+* **Confirmation/Acceptance:** \
+–Open the URL\
+–Enter the new password\
+–Enter the old password\
+–Click on Login
+ **(a) Success:** \
+-Valid user Logged in and referred to the home page!\
+-’Remember me’ ticked - store cookie/automatic login next time.\
+-’Remember me’ not ticked - force login next time.\
+**(b) Failure:** \
+-"Username in wrong format".\
+-"Unrecognized username, please try again".\
+-"Incorrect password, please try again".\
+-"Service unavailable, please try again".
+
+### 3.1.1 Student Perspective
+
+1. **As a** student\
+**I want to** check my numbers for the ongoing semester\
+**So that,** I can keep track of my performance.
+
+* **Confirmation/Acceptance**: \
+–Open the homepage\
+–Click on "Current Exam Marks" tab\
+–Choose a particular course\
+–Students can then view the current exam marks of particular course
+
+2. **As a** student\
+**I want to** check all previous courses offered by university\
+**So that,** I can keep track of my CGPA.
+* **Confirmation/Acceptance**: \
+–Open the homepage\
+–Click on "Course History" tab\
+–Students can then view the read only version of the names and corresponding result of all the previous courses along with CGPA on top of the page.
+
+3. **As a** student\
+**I want to** check my personal information\
+**So that,** I can keep my profile up to date.
+
+* **Confirmation/Acceptance**: \
+–Open the homepage\
+–Click on "Profile" tab\
+–Students can then view the previously saved version of their profile.\
+–Student can also update their personal information.
+
+4. **As a** student\
+**I want to** check my attendance summary\
+**So that,** I can keep track of the attendance percentage.
+
+* **Confirmation/Acceptance**: \
+–Open the homepage \
+–Click on "Attendance Summary" tab \
+–Choose a particular course \
+–Students can then view the read only version of their attendance summary of particular course.
+
+5. **As a** student \
+**I want to** check the notice board \
+**So that,** I can be aware of upcoming programs.
+
+* **Confirmation/Acceptance:** \
+–Open the homepage\
+–Click on "Notices" tab\
+–Students can then view the notices offered by authority.
+
+6. **As a** student\
+**I want to** pay my bills online \
+**So that,** I can be able to pay my due in time.
+
+* **Confirmation/Acceptance:** \
+–Open the profile tab \
+–Click on "Bill and Payment" tab \
+–Click on Bill Details \
+–Students can view if any payment is due and pay them online. \
+–Click on "Pay online" option. \
+–Choose the payment method - Visa/Master Card/PayPal/Tcash.\
+–Fill up the required account details.\
+–Click on "Pay".
+
+**(a) Success**: \
+-Congratulations! \
+your bill has been paid successfully. Thanks!” - pop up will show.
+
+**(b) Failure:**
+-"Insufficient balance, please try again later". \
+-"Card has been expired, try again with different account". \
+-"Incorrect credentials, please try again". \
+-"Service unavailable, please try again".
+
+### 3.1.2 Teacher Perspective
