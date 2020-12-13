@@ -339,8 +339,8 @@ and measurements placed on the system performance.
 time period.
 
 # Appendices
-# Appendix A
-# Glossary
+### Appendix A
+## Glossary
 
 **SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The
 software requirements specification lays out functional and non-functional requirements, and it may include a
